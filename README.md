@@ -10,12 +10,12 @@ come prebuilt from its binary cache.
 nix run github:lorenzorapetti/herdr
 ```
 
-or as a flake input:
+or install it with the home-manager module:
 
 ```nix
 inputs.herdr.url = "github:lorenzorapetti/herdr";
 # ...
-home.packages = [inputs.herdr.packages.${system}.herdr-app];
+imports = [inputs.herdr.homeModules.default];
 ```
 
 ## Updates

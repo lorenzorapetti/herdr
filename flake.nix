@@ -33,6 +33,8 @@
       };
     });
 
+    homeModules.default = import ./nix/home-module.nix {inherit self;};
+
     formatter = forEachSystem (pkgs: pkgs.alejandra);
   };
 }
